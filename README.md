@@ -16,7 +16,7 @@ Meus projetos levam a marca **ation** — domínio registrado para fins profissi
 Unir os dois lados da tecnologia:
 
 - **Construir** aplicações (Trilha Dev)
-- **Entender** onde e como elas rodam (Trilha Infra Moderna)
+- **Entender** onde e como elas rodam, da sala do datacenter à nuvem (Trilha Infra Moderna)
 
 Linux e Git são a base das duas trilhas.
 
@@ -41,18 +41,25 @@ Linux e Git são a base das duas trilhas.
 
 ### Trilha Infra Moderna
 
-| # | Tema | Status |
-| --- | ------ | -------- |
-| 01 | Linux (terminal, permissões, shell script) | 🟡 Em andamento |
-| 02 | Linux e redes aplicados a cloud | ⏳ Planejado |
-| 03 | Cloud (AWS) | ⏳ Planejado |
-| 04 | Containers (Docker) | ⏳ Planejado |
-| 05 | Kubernetes | ⏳ Planejado |
-| 06 | Infraestrutura como código (Terraform) | ⏳ Planejado |
-| 07 | CI/CD e automação | ⏳ Planejado |
-| 08 | Observabilidade e SRE | ⏳ Planejado |
+Do datacenter físico à nuvem: redes, servidores, virtualização, infraestrutura física, cloud, contêineres, observabilidade e segurança.
 
-> Roteiro detalhado da Trilha Dev disponível em [`trilha-dev.md`](https://github.com/pratesddev/doc_trilha_infra_moderna).
+| # | Tema | O que estudo | Status |
+| --- | ------ | -------------- | -------- |
+| 00 | Fundamentos de TI | Hardware, sistemas operacionais, binário e hexadecimal | ⏳ Planejado |
+| 01 | Redes | TCP/IP, sub-redes, VLANs, roteamento, DNS e DHCP, leaf-spine e VXLAN | ⏳ Planejado |
+| 02 | Linux e servidores | Terminal, permissões, systemd, shell script, SSH, hardware de servidor (BMC, RAID) | 🟡 Em andamento |
+| 03 | Virtualização e armazenamento | Proxmox/KVM, alta disponibilidade, NAS/SAN, iSCSI/NFS, backup e DR | ⏳ Planejado |
+| 04 | Infraestrutura física do datacenter | Tiers, energia, refrigeração, PUE, cabeamento estruturado e DCIM | ⏳ Planejado |
+| 05 | Cloud e infraestrutura como código | AWS, VPC, IAM, Terraform e Ansible | ⏳ Planejado |
+| 06 | Contêineres e Kubernetes | Docker, Compose, Kubernetes, Helm e GitOps | ⏳ Planejado |
+| 07 | CI/CD, observabilidade e SRE | Pipelines, Prometheus e Grafana, SLI/SLO, incidentes e postmortems | ⏳ Planejado |
+| 08 | Segurança, continuidade e gestão | Zero trust, ISO 27001, LGPD, plano de continuidade, RTO/RPO | ⏳ Planejado |
+
+> Roteiro detalhado da Trilha Infra Moderna disponível em [`doc_trilha_infra_moderna`](https://github.com/pratesddev/doc_trilha_infra_moderna).
+
+#### 🏁 Projeto final da trilha
+
+Um **mini datacenter virtual** documentado no GitHub: rede segmentada em VLANs, cluster Proxmox, servidores provisionados com Terraform e Ansible, cluster k3s com uma aplicação em contêineres, monitoramento com Prometheus e Grafana, projeto físico (energia, refrigeração e racks) e plano de backup e DR com RTO e RPO testados.
 
 ---
 
@@ -72,6 +79,10 @@ Ordenadas do nível **inicial → avançado**.
 | Certificação | Área | Tipo | Custo estimado | Status |
 | -------------- | ------ | ------ | ---------------- | -------- |
 | freeCodeCamp (Responsive Web Design + JavaScript + Front End Libraries + Back End and APIs) | Front-end / Full-stack | 🟢 Gratuita + Recomendada | **Gratuita** | ⏳ Planejada |
+| Cisco Networking Academy (*Networking Basics* e *Switching, Routing and Wireless Essentials*) | Redes | 🟢 Gratuita + Recomendada | **Gratuita** (certificado de conclusão) | ⏳ Planejada |
+| Linux Foundation: *Introduction to Linux* | Linux | 🟢 Gratuita + Recomendada | **Gratuita** | ⏳ Planejada |
+| Schneider Electric Data Center University | Infraestrutura física de datacenter | 🟢 Gratuita + Recomendada | **Gratuita** | ⏳ Planejada |
+| Fortinet NSE 1 a 3 | Segurança | 🟢 Gratuita + Recomendada | **Gratuita** | ⏳ Planejada |
 | Microsoft Azure Fundamentals (AZ-900) | Cloud | 🟢 Gratuita + Recomendada* | US$ 99 (frequentemente gratuita com voucher) | ⏳ Planejada |
 | AWS Certified Cloud Practitioner | Cloud | 🔵 Paga + Recomendada | US$ 100 | ⏳ Planejada |
 | Meta Front-End Developer Professional Certificate | Front-end | 🔵 Paga + Recomendada | ~US$ 300–420 | ⏳ Planejada |
@@ -83,18 +94,22 @@ Ordenadas do nível **inicial → avançado**.
 
 | Certificação | Área | Tipo | Custo estimado | Status |
 | -------------- | ------ | ------ | ---------------- | -------- |
+| Cisco CCNA **ou** CompTIA Network+ (escolher uma) | Redes | 🔵 Paga + Recomendada | Verificar no site oficial | ⏳ Planejada |
+| LFCS (Linux Foundation Certified System Administrator) **ou** Red Hat RHCSA | Linux | 🔵 Paga + Recomendada | LFCS: US$ 445 (inclui 1 retake) · RHCSA: verificar no site oficial | ⏳ Planejada |
+| CDCP (Certified Data Centre Professional, EPI) | Infraestrutura física de datacenter | 🔵 Paga + Recomendada | Verificar no site oficial | ⏳ Planejada |
 | HashiCorp Certified: Terraform Associate | IaC | 🔴 Paga + Obrigatória | ~US$ 70,50 + impostos | ⏳ Planejada |
 | KCNA (Kubernetes and Cloud Native Associate) | Cloud native | 🔵 Paga + Recomendada | ~US$ 250 | ⏳ Planejada |
-| LFCS (Linux Foundation Certified System Administrator) | Linux | 🔵 Paga + Recomendada | US$ 445 (inclui 1 retake) | ⏳ Planejada |
 | AWS Certified Solutions Architect – Associate | Cloud | 🔴 Paga + Obrigatória | US$ 150 | ⏳ Planejada |
 | CKA (Certified Kubernetes Administrator) | Kubernetes | 🔴 Paga + Obrigatória | US$ 445 (inclui 1 retake) | ⏳ Planejada |
 | PCA (Prometheus Certified Associate) | Observabilidade | 🔵 Paga + Recomendada | Verificar no site oficial | ⏳ Planejada |
 | CGOA (GitOps Certified Associate) | GitOps | 🔵 Paga + Recomendada | Verificar no site oficial | ⏳ Planejada |
+| CompTIA Security+ | Segurança | 🔵 Paga + Recomendada | Verificar no site oficial | ⏳ Planejada |
 
 ### 3. Nível Avançado / Especialista
 
 | Certificação | Área | Tipo | Custo estimado | Status |
 | -------------- | ------ | ------ | ---------------- | -------- |
+| Uptime Institute ATD (projeto) ou AOS (operações) | Infraestrutura física de datacenter | 🔵 Paga + Recomendada | Verificar no site oficial | ⏳ Planejada |
 | CKS (Certified Kubernetes Security Specialist) | Segurança K8s | 🔵 Paga + Recomendada | US$ 445 (inclui 1 retake) | ⏳ Planejada |
 | CNPA (Cloud Native Platform Engineer Associate) | Platform Engineering | 🔵 Paga + Recomendada | Verificar no site oficial | ⏳ Planejada |
 | AWS DevOps Engineer – Professional ou Google Professional Cloud DevOps Engineer | Cloud DevOps / SRE | 🔵 Paga + Recomendada | US$ 300 (AWS) | ⏳ Planejada |
@@ -102,6 +117,7 @@ Ordenadas do nível **inicial → avançado**.
 > **Notas sobre custos**  
 > Valores em USD, sujeitos a variação cambial, impostos e vouchers.  
 > freeCodeCamp é 100% gratuita.  
+> Os cursos da Cisco Networking Academy, da Linux Foundation, da Schneider Electric e da Fortinet são gratuitos; o certificado de conclusão é diferente do exame de certificação.  
 > Após a primeira certificação AWS, há 50% de desconto na próxima.  
 > Sempre confirme o valor oficial no site do provedor.
 
