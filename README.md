@@ -45,8 +45,8 @@ Do datacenter físico à nuvem: redes, servidores, virtualização, infraestrutu
 
 | # | Tema | O que estudo | Status |
 | --- | ------ | -------------- | -------- |
-| 00 | Fundamentos de TI | Hardware, sistemas operacionais, binário e hexadecimal | ⏳ Planejado |
-| 01 | Redes | TCP/IP, sub-redes, VLANs, roteamento, DNS e DHCP, leaf-spine e VXLAN | ⏳ Planejado |
+| 00 | Fundamentos de TI | Hardware, sistemas operacionais, binário e hexadecimal | ✅ Concluído |
+| 01 | Redes | TCP/IP, sub-redes, VLANs, roteamento, DNS e DHCP, leaf-spine e VXLAN | 🟡 Em andamento |
 | 02 | Linux e servidores | Terminal, permissões, systemd, shell script, SSH, hardware de servidor (BMC, RAID) | 🟡 Em andamento |
 | 03 | Virtualização e armazenamento | Proxmox/KVM, alta disponibilidade, NAS/SAN, iSCSI/NFS, backup e DR | ⏳ Planejado |
 | 04 | Infraestrutura física do datacenter | Tiers, energia, refrigeração, PUE, cabeamento estruturado e DCIM | ⏳ Planejado |
